@@ -16,7 +16,7 @@ I am a Computer Science student at [Poznan University of Technology](https://www
 
 ## 🧑‍💻 Why Work With Me?
 
-- **C++ Lead Expert:** Deep knowledge of C++ (STD, CUDA), including memory management, parallel computing, and modern patterns.
+- **C++:** Deep knowledge of C++ (STD, CUDA), including memory management, parallel computing, and modern patterns.
 - **Backend & Networking:** Capable of designing, implementing, and optimizing robust backend architectures and networked systems.
 - **Performance-Driven:** Proficient in leveraging GPU acceleration (CUDA) and multi-threaded processing for real-world efficiency gains.
 - **End-to-End Ownership:** From prototyping and debugging to deployment and documentation.
