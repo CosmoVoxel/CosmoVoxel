@@ -2,7 +2,7 @@
 
 ![Student](https://img.shields.io/badge/status-student-blue)
 ![Freelancer](https://img.shields.io/badge/role-freelancer-success)
-![C++](https://img.shields.io/badge/C++-lead%20-junior)
+![C++ Junior](https://img.shields.io/badge/C%2B%2B-Junior-blue)
 ![Python](https://img.shields.io/badge/Python-advanced-yellow)
 
 <!--
